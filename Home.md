@@ -1,0 +1,5 @@
+Welcome to the CSE299--Predicting-the-Risk-of-Depression-Based-on-ECG-using-RNN. wiki!
+This project was created on the basis of "Time Series Anomaly Detection using LSTM Autoencoders with PyTorch in Python" by Varily Vlecov. I have upgraded some parts of this code and also added new parts to it, that is related to my research.
+ 
+2
+​
